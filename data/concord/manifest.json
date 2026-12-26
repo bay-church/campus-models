@@ -1,0 +1,145 @@
+{
+  "id": "concord",
+  "title": "The Bay Church, Concord",
+  "model": "model.glb",
+  "description": "Existing building, proposed addition and grounds.",
+  "note": "The parking lot is left out, and the trees are simplified.",
+  "ar": {
+    "iphone": "tabletop.usdz",
+    "android": "tabletop.glb",
+    "size": "about 60 cm wide"
+  },
+  "sun": {
+    "from": [
+      0.74,
+      0.58,
+      0.35
+    ],
+    "radius": 115
+  },
+  "views": [
+    {
+      "name": "Front",
+      "position": [
+        142,
+        104,
+        164
+      ],
+      "target": [
+        14,
+        0,
+        6
+      ],
+      "fov": 36,
+      "fit": true
+    },
+    {
+      "name": "Entrance",
+      "position": [
+        75,
+        10,
+        72
+      ],
+      "target": [
+        18,
+        9,
+        14
+      ],
+      "fov": 36
+    },
+    {
+      "name": "Patio",
+      "position": [
+        105,
+        32,
+        45
+      ],
+      "target": [
+        48,
+        4,
+        20
+      ],
+      "fov": 36
+    },
+    {
+      "name": "Rear",
+      "position": [
+        -122,
+        104,
+        -166
+      ],
+      "target": [
+        12,
+        0,
+        -4
+      ],
+      "fov": 36,
+      "fit": true
+    },
+    {
+      "name": "Roof",
+      "position": [
+        18,
+        270,
+        6
+      ],
+      "target": [
+        18,
+        0,
+        5
+      ],
+      "fov": 36,
+      "fit": true
+    }
+  ],
+  "parts": [
+    {
+      "label": "Roofs",
+      "nodes": [
+        "Clay_tile_roof",
+        "Flat_roof"
+      ]
+    },
+    {
+      "label": "Solar",
+      "nodes": [
+        "Solar_panels"
+      ]
+    },
+    {
+      "label": "Trellises",
+      "nodes": [
+        "Trellis_cedar",
+        "Bronze_posts"
+      ]
+    },
+    {
+      "label": "Canopies",
+      "nodes": [
+        "Canopy_plaster"
+      ]
+    },
+    {
+      "label": "Grounds",
+      "nodes": [
+        "Ground",
+        "Building_pad",
+        "Ground_edge",
+        "Glass_screens",
+        "Pool_water",
+        "Planted_slope",
+        "Lawn",
+        "Site_concrete",
+        "Paving",
+        "Crosses",
+        "Stone",
+        "Screen_posts",
+        "Tree_trunks",
+        "Tree_leaves"
+      ],
+      "standIns": [
+        "Base_added"
+      ]
+    }
+  ]
+}

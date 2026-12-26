@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+		<meta name="robots" content="noindex" />
+		<title>The Bay Church site models</title>
+		<!-- The top of the sky, as in styles.css -->
+		<meta name="theme-color" content="#9bcce8" />
+		<meta name="apple-mobile-web-app-title" content="Bay Church" />
+		<link rel="manifest" href="./app-manifest.json" />
+		<link rel="icon" type="image/png" sizes="96x96" href="./favicon.png" />
+		<link rel="icon" type="image/svg+xml" sizes="any" href="./favicon.svg" />
+		<link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+		<script type="module" crossorigin src="./assets/index-DY4O708j.js"></script>
+		<link rel="stylesheet" crossorigin href="./assets/index-Bmuy-ST2.css">
+	</head>
+	<body class="bc-text loading">
+		<canvas
+			id="view"
+			tabindex="0"
+			role="img"
+			aria-label="3D model. Drag or use the arrow keys to turn it, plus and minus to zoom. Near the ground, W, A, S and D walk."
+		></canvas>
+		<header id="bar">
+			<div class="logo-tile"><span class="logo"></span></div>
+			<h1 class="bc-heading">The Bay Church</h1>
+			<button
+				id="campus"
+				class="bc-button flat"
+				type="button"
+				aria-expanded="false"
+				aria-controls="sites"
+				hidden
+			>
+				<span></span>
+				<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6" /></svg>
+			</button>
+			<button
+				id="about"
+				class="bc-button flat"
+				type="button"
+				aria-label="About this model"
+				aria-expanded="false"
+				aria-controls="description"
+			>
+				<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+					<path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0M12 11v5M12 7.6v.2" />
+				</svg>
+			</button>
+			<button id="tour" class="bc-button flat" type="button" hidden>Walking tour</button>
+			<div id="space"></div>
+		</header>
+		<div id="time" role="group" aria-label="Today or the concept" hidden>
+			<button id="today" class="bc-button flat" type="button" aria-pressed="false">Today</button>
+			<input
+				id="age"
+				type="range"
+				min="0"
+				max="1"
+				step="0.001"
+				value="1"
+				aria-label="From today to the concept"
+				aria-valuetext="Concept"
+			/>
+			<button id="concept" class="bc-button flat" type="button" aria-pressed="true">Concept</button>
+		</div>
+		<nav id="sites" class="card" aria-label="Campuses" hidden></nav>
+		<section id="description" class="card" aria-labelledby="title" hidden>
+			<h2 id="title" class="bc-heading"></h2>
+		</section>
+		<p id="tip" class="card" role="status" hidden></p>
+		<img id="still" alt="" />
+		<div id="curtain" aria-hidden="true"></div>
+		<div id="caption" role="status">
+			<h2 id="stop" class="bc-heading"></h2>
+			<p id="tour-help">
+				Press <kbd>Space</kbd> or <kbd>→</kbd> to go on, <kbd>←</kbd> to go back, <kbd>Esc</kbd> to
+				leave
+			</p>
+		</div>
+		<div id="message">
+			<span class="logo"></span>
+			<p class="bc-heading" aria-hidden="true">The Bay Church</p>
+			<p id="status" role="status">Loading the model</p>
+		</div>
+		<footer id="controls" hidden>
+			<p id="keys" hidden>
+				<kbd>WASD</kbd> to walk, <b>Shift</b> to go faster, drag to look around
+			</p>
+			<div id="joystick" aria-hidden="true" hidden><span></span></div>
+			<div id="where" role="group" aria-label="Where you are">
+				<button id="previous" class="bc-button flat" type="button" aria-label="Previous view">
+					<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+						<path d="M14.5 5.5 8 12l6.5 6.5" />
+					</svg>
+				</button>
+				<button id="here" class="bc-button flat" type="button" aria-controls="panel">
+					<span aria-live="polite">
+						<span id="place" class="bc-heading"></span>
+						<span id="spot"></span>
+					</span>
+					<span id="count"></span>
+					<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+						<path d="M6 14.5l6-6 6 6" />
+					</svg>
+				</button>
+				<button id="next" class="bc-button flat" type="button" aria-label="Next view">
+					<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+						<path d="M9.5 5.5 16 12l-6.5 6.5" />
+					</svg>
+				</button>
+			</div>
+			<div id="sheet">
+				<div id="tabs" role="group" aria-label="Panels">
+					<button class="bc-button flat" type="button" aria-controls="panel" data-panel="views">
+						<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+							<path
+								d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21zM14.5 9.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"
+							/>
+						</svg>
+						<span>Places</span>
+					</button>
+					<button class="bc-button flat" type="button" aria-controls="panel" data-panel="parts">
+						<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+							<path d="M12 4l9 4.5-9 4.5-9-4.5zM3.5 13 12 17.3 20.5 13" />
+						</svg>
+						<span>Show or hide</span>
+					</button>
+					<button class="bc-button flat" type="button" aria-controls="panel" data-panel="movement">
+						<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+							<path
+								d="M3 7h9M17 7h4M3 17h4M12 17h9M17 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M12 17a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"
+							/>
+						</svg>
+						<span>Settings</span>
+					</button>
+					<button class="bc-button flat close" type="button" aria-label="Close">
+						<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+							<path d="M6 6l12 12M18 6 6 18" />
+						</svg>
+					</button>
+				</div>
+				<section id="panel" aria-labelledby="panel-title" hidden>
+					<div id="panel-head">
+						<h2 id="panel-title" class="bc-heading"></h2>
+						<button class="bc-button flat close" type="button" aria-label="Close">
+							<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+								<path d="M6 6l12 12M18 6 6 18" />
+							</svg>
+						</button>
+					</div>
+					<div id="views" hidden></div>
+					<div id="parts" hidden></div>
+					<form id="movement" hidden>
+						<label>Invert looking around <input type="checkbox" name="invertLook" /></label>
+						<label>Invert turning the model <input type="checkbox" name="invertTurn" /></label>
+						<label class="speed">
+							Turning speed
+							<input type="range" name="turnSpeed" min="0.5" max="2" step="0.25" />
+						</label>
+						<label class="speed">
+							Walking speed
+							<input type="range" name="walkSpeed" min="0.5" max="2" step="0.25" />
+						</label>
+						<label>
+							Picture quality
+							<select name="quality">
+								<option value="auto">Automatic</option>
+								<option value="low">Low</option>
+								<option value="medium">Medium</option>
+								<option value="high">High</option>
+							</select>
+						</label>
+						<button class="bc-button flat" type="reset">Reset</button>
+					</form>
+				</section>
+			</div>
+		</footer>
+	</body>
+</html>
