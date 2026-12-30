@@ -1,0 +1,20 @@
+{
+  "name": "The Bay Church site models",
+  "short_name": "Bay Church",
+  "description": "3D models of The Bay Church campuses",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#49a3d6",
+  "theme_color": "#9bcce8",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

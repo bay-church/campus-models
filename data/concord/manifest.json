@@ -1,0 +1,1876 @@
+{
+  "id": "concord",
+  "title": "The Bay Church, Concord",
+  "model": "model.glb",
+  "floor": 5.5,
+  "rooms": {
+    "auditorium": {
+      "model": "auditorium.glb",
+      "overhead": [
+        "Overhead"
+      ],
+      "ceiling": 13.4
+    },
+    "lobby": {
+      "model": "lobby.glb",
+      "overhead": [
+        "Overhead"
+      ],
+      "ceiling": 13.4,
+      "open": true
+    },
+    "kids": {
+      "model": "kids.glb",
+      "overhead": [
+        "Overhead"
+      ],
+      "ceiling": 8.9,
+      "open": true
+    },
+    "classrooms": {
+      "model": "classrooms.glb",
+      "overhead": [
+        "Overhead"
+      ],
+      "ceiling": 8.7
+    },
+    "offices": {
+      "model": "offices.glb",
+      "overhead": [
+        "Overhead"
+      ],
+      "ceiling": 8.9,
+      "open": true
+    },
+    "restrooms": {
+      "model": "restrooms.glb",
+      "overhead": [
+        "Overhead"
+      ],
+      "ceiling": 8.7
+    },
+    "hall": {
+      "model": "hall.glb",
+      "overhead": [
+        "Overhead"
+      ],
+      "ceiling": 10.7,
+      "open": true
+    }
+  },
+  "description": "Existing building, proposed addition with its lobby, auditorium, kids wing, offices, multi-purpose hall and the rooms under the risers, and grounds.",
+  "note": "The corner tower, stone, arched windows, awnings, lanterns and plaza furniture are ideas after The Veranda in Concord, not part of the architect's design. Plants and cars are illustrative. Interior finishes, furniture and lighting are illustrative, and so are the hall in the west wing and its layout. Today's doors, windows and sheds are approximate. The land around it is shown as it is today: aerial photos by USDA NAIP, 2024, and ground heights by the USGS. Neighboring buildings are simplified, with outlines by FEMA and Oak Ridge National Laboratory.",
+  "surroundings": {
+    "model": "surroundings.glb",
+    "lifts": {
+      "Ground_edge": null
+    }
+  },
+  "today": {
+    "model": "today.glb",
+    "stages": [
+      {
+        "nodes": [
+          "Building_pad",
+          "Paving",
+          "Lawn",
+          "Planted_slope",
+          "Site_concrete",
+          "Pool_water",
+          "Stone"
+        ],
+        "groups": [
+          "New drive"
+        ],
+        "from": 0.14,
+        "to": 0.46,
+        "how": "fade"
+      },
+      {
+        "nodes": [
+          "Stucco_white_new",
+          "Stucco_tan",
+          "Glazing",
+          "Flat_roof_new",
+          "Entrance_glass",
+          "Entrance_frames"
+        ],
+        "from": 0.36,
+        "to": 0.7,
+        "how": "rise"
+      },
+      {
+        "nodes": [
+          "Canopy_plaster",
+          "Canopy_soffit"
+        ],
+        "from": 0.48,
+        "to": 0.76,
+        "how": "rise"
+      },
+      {
+        "groups": [
+          "Character"
+        ],
+        "from": 0.56,
+        "to": 0.82,
+        "how": "rise"
+      },
+      {
+        "groups": [
+          "Plaza"
+        ],
+        "from": 0.68,
+        "to": 0.86,
+        "how": "rise"
+      },
+      {
+        "nodes": [
+          "Trellis_cedar",
+          "Bronze_posts"
+        ],
+        "from": 0.66,
+        "to": 0.84,
+        "how": "rise"
+      },
+      {
+        "nodes": [
+          "Glass_screens",
+          "Screen_posts",
+          "Crosses"
+        ],
+        "from": 0.72,
+        "to": 0.88,
+        "how": "rise"
+      },
+      {
+        "nodes": [
+          "Solar_panels",
+          "Solar_backs"
+        ],
+        "from": 0.8,
+        "to": 0.96,
+        "how": "fade"
+      },
+      {
+        "groups": [
+          "Trees",
+          "Planting"
+        ],
+        "from": 0.5,
+        "to": 0.98,
+        "how": "grow"
+      },
+      {
+        "groups": [
+          "Visiting vehicles"
+        ],
+        "from": 0.8,
+        "to": 1,
+        "how": "grow"
+      }
+    ]
+  },
+  "ar": {
+    "iphone": "tabletop.usdz",
+    "android": "tabletop.glb",
+    "size": "about 60 cm wide"
+  },
+  "sun": {
+    "from": [
+      0.74,
+      0.58,
+      0.35
+    ],
+    "radius": 115,
+    "turn": -160.47
+  },
+  "lights": {
+    "lamps": [
+      {
+        "at": [
+          61.8,
+          6.4,
+          23.9
+        ],
+        "to": [
+          61.8,
+          15,
+          20.9
+        ],
+        "angle": 24,
+        "reach": 30,
+        "power": 130
+      },
+      {
+        "at": [
+          66.3,
+          6.4,
+          24.4
+        ],
+        "to": [
+          66.3,
+          15,
+          21.4
+        ],
+        "angle": 24,
+        "reach": 30,
+        "power": 130
+      },
+      {
+        "at": [
+          70.9,
+          6.4,
+          24.9
+        ],
+        "to": [
+          70.9,
+          15,
+          21.9
+        ],
+        "angle": 24,
+        "reach": 30,
+        "power": 130
+      },
+      {
+        "at": [
+          23.6,
+          6,
+          43.1
+        ],
+        "to": [
+          22,
+          12,
+          41.5
+        ],
+        "angle": 55,
+        "reach": 13,
+        "power": 30.8
+      },
+      {
+        "at": [
+          29.6,
+          6,
+          37.1
+        ],
+        "to": [
+          28,
+          12,
+          35.5
+        ],
+        "angle": 55,
+        "reach": 13,
+        "power": 30.8
+      },
+      {
+        "at": [
+          36.6,
+          6,
+          30.1
+        ],
+        "to": [
+          35,
+          12,
+          28.5
+        ],
+        "angle": 55,
+        "reach": 13,
+        "power": 30.8
+      },
+      {
+        "at": [
+          42.6,
+          6,
+          24.1
+        ],
+        "to": [
+          41,
+          12,
+          22.5
+        ],
+        "angle": 55,
+        "reach": 13,
+        "power": 30.8
+      },
+      {
+        "at": [
+          27,
+          6,
+          52
+        ],
+        "to": [
+          15,
+          15.5,
+          41
+        ],
+        "angle": 26,
+        "reach": 26,
+        "power": 150
+      },
+      {
+        "at": [
+          29,
+          8.4,
+          38
+        ],
+        "to": [
+          29,
+          5.5,
+          38
+        ],
+        "angle": 65,
+        "reach": 9,
+        "power": 11.0
+      },
+      {
+        "at": [
+          33.5,
+          8.4,
+          33.5
+        ],
+        "to": [
+          33.5,
+          5.5,
+          33.5
+        ],
+        "angle": 65,
+        "reach": 9,
+        "power": 11.0
+      },
+      {
+        "at": [
+          38,
+          8.4,
+          29
+        ],
+        "to": [
+          38,
+          5.5,
+          29
+        ],
+        "angle": 65,
+        "reach": 9,
+        "power": 11.0
+      },
+      {
+        "at": [
+          -18,
+          5.8,
+          40.5
+        ],
+        "to": [
+          -18,
+          11,
+          38
+        ],
+        "angle": 55,
+        "reach": 12,
+        "power": 26.4
+      },
+      {
+        "at": [
+          -6,
+          5.8,
+          40.5
+        ],
+        "to": [
+          -6,
+          11,
+          38
+        ],
+        "angle": 55,
+        "reach": 12,
+        "power": 26.4
+      },
+      {
+        "at": [
+          8,
+          5.8,
+          40.5
+        ],
+        "to": [
+          8,
+          11,
+          38
+        ],
+        "angle": 55,
+        "reach": 12,
+        "power": 26.4
+      },
+      {
+        "at": [
+          42.5,
+          6,
+          -26
+        ],
+        "to": [
+          40,
+          10,
+          -26
+        ],
+        "angle": 55,
+        "reach": 12,
+        "power": 22.0
+      },
+      {
+        "at": [
+          42.5,
+          6,
+          -14
+        ],
+        "to": [
+          40,
+          10,
+          -14
+        ],
+        "angle": 55,
+        "reach": 12,
+        "power": 22.0
+      },
+      {
+        "at": [
+          42.5,
+          6,
+          -2
+        ],
+        "to": [
+          40,
+          10,
+          -2
+        ],
+        "angle": 55,
+        "reach": 12,
+        "power": 22.0
+      },
+      {
+        "at": [
+          47,
+          10.4,
+          27
+        ],
+        "to": [
+          47,
+          5.5,
+          27
+        ],
+        "angle": 70,
+        "reach": 16,
+        "power": 40
+      },
+      {
+        "at": [
+          38,
+          10.4,
+          37
+        ],
+        "to": [
+          38,
+          5.5,
+          37
+        ],
+        "angle": 70,
+        "reach": 16,
+        "power": 40
+      },
+      {
+        "at": [
+          27,
+          10.4,
+          45
+        ],
+        "to": [
+          27,
+          5.5,
+          45
+        ],
+        "angle": 70,
+        "reach": 16,
+        "power": 40
+      }
+    ],
+    "panes": [
+      [
+        23.78,
+        9.2,
+        37.89
+      ],
+      [
+        40.65,
+        9.2,
+        20.95
+      ],
+      [
+        43.47,
+        9.2,
+        18.12
+      ],
+      [
+        -5.9,
+        8.7,
+        38.17
+      ],
+      [
+        3.3,
+        8.7,
+        38.17
+      ],
+      [
+        7.7,
+        8.7,
+        38.17
+      ],
+      [
+        -17.75,
+        8.7,
+        38.17
+      ],
+      [
+        40.24,
+        8.2,
+        -3.35
+      ],
+      [
+        40.24,
+        8.2,
+        -12.6
+      ],
+      [
+        -32.98,
+        8.8,
+        21.89
+      ],
+      [
+        -10.14,
+        9.49,
+        42.89
+      ],
+      [
+        1.81,
+        9.49,
+        46.89
+      ],
+      [
+        13.56,
+        9.49,
+        50.83
+      ],
+      [
+        37.28,
+        9.49,
+        47.97
+      ],
+      [
+        48.31,
+        9.49,
+        36.94
+      ],
+      [
+        66.9,
+        9.49,
+        1.8
+      ],
+      [
+        47.6,
+        9.49,
+        15.6
+      ]
+    ],
+    "poles": {
+      "height": 7.6,
+      "onLand": true,
+      "at": [
+        [
+          -30.3,
+          5.2,
+          56.9
+        ],
+        [
+          -30.3,
+          3.35,
+          84.0
+        ],
+        [
+          -22.0,
+          2.71,
+          109.8
+        ],
+        [
+          -48.8,
+          2.88,
+          106.0
+        ],
+        [
+          -69.8,
+          2.62,
+          123.0
+        ],
+        [
+          4.9,
+          2.91,
+          107.0
+        ],
+        [
+          -96.3,
+          3.63,
+          117.9
+        ],
+        [
+          27.4,
+          4.16,
+          92.0
+        ],
+        [
+          -123.0,
+          4.82,
+          113.8
+        ],
+        [
+          -57.8,
+          3.94,
+          80.4
+        ],
+        [
+          -62.0,
+          5.34,
+          53.8
+        ],
+        [
+          -84.5,
+          5.65,
+          76.2
+        ],
+        [
+          61.7,
+          5.03,
+          87.8
+        ],
+        [
+          68.2,
+          4.28,
+          114.3
+        ],
+        [
+          87.2,
+          5.47,
+          72.4
+        ],
+        [
+          98.7,
+          5.77,
+          47.9
+        ],
+        [
+          101.2,
+          5.85,
+          20.9
+        ],
+        [
+          113.7,
+          5.93,
+          -3.1
+        ],
+        [
+          135.4,
+          6.73,
+          -19.3
+        ],
+        [
+          160.4,
+          7.3,
+          -29.8
+        ],
+        [
+          184.4,
+          7.56,
+          -42.3
+        ]
+      ]
+    }
+  },
+  "views": [
+    {
+      "name": "Front",
+      "area": "Outside",
+      "position": [
+        142,
+        104,
+        164
+      ],
+      "target": [
+        14,
+        0,
+        6
+      ],
+      "fov": 36,
+      "fit": true
+    },
+    {
+      "name": "Entrance",
+      "area": "Outside",
+      "position": [
+        75,
+        10,
+        72
+      ],
+      "target": [
+        18,
+        9,
+        14
+      ],
+      "fov": 36
+    },
+    {
+      "name": "Street",
+      "area": "Outside",
+      "position": [
+        22,
+        8,
+        74
+      ],
+      "target": [
+        -2,
+        9.5,
+        36
+      ],
+      "fov": 45
+    },
+    {
+      "name": "Patio",
+      "area": "Outside",
+      "position": [
+        105,
+        32,
+        45
+      ],
+      "target": [
+        48,
+        4,
+        20
+      ],
+      "fov": 36
+    },
+    {
+      "name": "Rear",
+      "area": "Outside",
+      "position": [
+        -122,
+        104,
+        -166
+      ],
+      "target": [
+        12,
+        0,
+        -4
+      ],
+      "fov": 36,
+      "fit": true
+    },
+    {
+      "name": "Roof",
+      "area": "Outside",
+      "position": [
+        18,
+        270,
+        6
+      ],
+      "target": [
+        18,
+        0,
+        5
+      ],
+      "fov": 36,
+      "fit": true
+    },
+    {
+      "name": "From the entrance",
+      "area": "Lobby",
+      "room": "lobby",
+      "inside": true,
+      "position": [
+        26.03,
+        7.21,
+        28.32
+      ],
+      "target": [
+        -5.98,
+        8.08,
+        17.14
+      ],
+      "fov": 58
+    },
+    {
+      "name": "Cafe",
+      "area": "Lobby",
+      "room": "lobby",
+      "inside": true,
+      "position": [
+        -10.3,
+        7.21,
+        25.78
+      ],
+      "target": [
+        2.15,
+        7.42,
+        36.44
+      ],
+      "fov": 56
+    },
+    {
+      "name": "Baptistery",
+      "area": "Lobby",
+      "room": "lobby",
+      "inside": true,
+      "position": [
+        -10.3,
+        7.21,
+        22.47
+      ],
+      "target": [
+        -21.73,
+        7.42,
+        27.3
+      ],
+      "fov": 54
+    },
+    {
+      "name": "Guest center",
+      "area": "Lobby",
+      "room": "lobby",
+      "inside": true,
+      "position": [
+        0.63,
+        7.21,
+        17.14
+      ],
+      "target": [
+        10.79,
+        7.57,
+        8.76
+      ],
+      "fov": 56
+    },
+    {
+      "name": "Mezzanine",
+      "area": "Lobby",
+      "room": "lobby",
+      "inside": true,
+      "position": [
+        0.63,
+        11.12,
+        9.77
+      ],
+      "target": [
+        -0.9,
+        7.31,
+        34.92
+      ],
+      "fov": 62
+    },
+    {
+      "name": "Lobby plan",
+      "area": "Lobby",
+      "room": "lobby",
+      "position": [
+        5.6,
+        87.5,
+        24.6
+      ],
+      "target": [
+        5.6,
+        5.5,
+        20
+      ],
+      "fov": 34,
+      "fit": true,
+      "hide": [
+        "Roofs",
+        "Solar",
+        "Trellises",
+        "Canopies"
+      ]
+    },
+    {
+      "name": "Corridor",
+      "area": "Kids",
+      "room": "kids",
+      "inside": true,
+      "position": [
+        -29.04,
+        7.06,
+        6.45
+      ],
+      "target": [
+        -36.97,
+        6.76,
+        6.22
+      ],
+      "fov": 58
+    },
+    {
+      "name": "Front nursery",
+      "area": "Kids",
+      "room": "kids",
+      "inside": true,
+      "position": [
+        -29.55,
+        7.06,
+        14.6
+      ],
+      "target": [
+        -35.95,
+        6.55,
+        9.77
+      ],
+      "fov": 56
+    },
+    {
+      "name": "Toddlers",
+      "area": "Kids",
+      "room": "kids",
+      "inside": true,
+      "position": [
+        -45.35,
+        7.06,
+        13.84
+      ],
+      "target": [
+        -45.09,
+        6.4,
+        18.66
+      ],
+      "fov": 58
+    },
+    {
+      "name": "Cribs",
+      "area": "Kids",
+      "room": "kids",
+      "inside": true,
+      "position": [
+        -41.64,
+        7.06,
+        12.31
+      ],
+      "target": [
+        -47.13,
+        6.45,
+        8.76
+      ],
+      "fov": 58
+    },
+    {
+      "name": "Big nursery",
+      "area": "Kids",
+      "room": "kids",
+      "inside": true,
+      "position": [
+        -38.24,
+        7.11,
+        6.35
+      ],
+      "target": [
+        -46.11,
+        6.45,
+        0.12
+      ],
+      "fov": 56
+    },
+    {
+      "name": "Moms' room",
+      "area": "Kids",
+      "room": "kids",
+      "inside": true,
+      "position": [
+        -39.3,
+        7.01,
+        -3.56
+      ],
+      "target": [
+        -45.6,
+        6.45,
+        -5.47
+      ],
+      "fov": 56
+    },
+    {
+      "name": "Family room",
+      "area": "Kids",
+      "room": "kids",
+      "inside": true,
+      "position": [
+        -39.13,
+        7.06,
+        -8.89
+      ],
+      "target": [
+        -43.82,
+        6.45,
+        -13.34
+      ],
+      "fov": 58
+    },
+    {
+      "name": "Play area",
+      "area": "Kids",
+      "room": "kids",
+      "inside": true,
+      "position": [
+        -31.38,
+        7.06,
+        27.94
+      ],
+      "target": [
+        -24.77,
+        6.65,
+        27.05
+      ],
+      "fov": 58
+    },
+    {
+      "name": "Volunteer center",
+      "area": "Kids",
+      "room": "kids",
+      "inside": true,
+      "position": [
+        -28.84,
+        7.06,
+        21.84
+      ],
+      "target": [
+        -24.52,
+        6.6,
+        24.51
+      ],
+      "fov": 58
+    },
+    {
+      "name": "Play yard",
+      "area": "Kids",
+      "room": "kids",
+      "inside": true,
+      "position": [
+        -33.28,
+        7.06,
+        27.3
+      ],
+      "target": [
+        -42.55,
+        6.04,
+        23.49
+      ],
+      "fov": 56
+    },
+    {
+      "name": "Kids plan",
+      "area": "Kids",
+      "room": "kids",
+      "position": [
+        -36.5,
+        58.5,
+        7
+      ],
+      "target": [
+        -39.3,
+        5.5,
+        7
+      ],
+      "fov": 34,
+      "fit": true,
+      "hide": [
+        "Roofs",
+        "Solar",
+        "Trellises",
+        "Canopies"
+      ]
+    },
+    {
+      "name": "Room 1",
+      "area": "Under the risers",
+      "room": "classrooms",
+      "inside": true,
+      "position": [
+        -15.33,
+        7.11,
+        4.9
+      ],
+      "target": [
+        -18.04,
+        6.76,
+        8.76
+      ],
+      "fov": 60
+    },
+    {
+      "name": "Room 2",
+      "area": "Under the risers",
+      "room": "classrooms",
+      "inside": true,
+      "position": [
+        -14.21,
+        7.11,
+        4.85
+      ],
+      "target": [
+        -11.69,
+        6.76,
+        10.03
+      ],
+      "fov": 60
+    },
+    {
+      "name": "Room 3",
+      "area": "Under the risers",
+      "room": "classrooms",
+      "inside": true,
+      "position": [
+        -9.38,
+        7.11,
+        4.9
+      ],
+      "target": [
+        -6.61,
+        6.76,
+        8.76
+      ],
+      "fov": 60
+    },
+    {
+      "name": "Classroom plan",
+      "area": "Under the risers",
+      "room": "classrooms",
+      "position": [
+        -12.3,
+        27.5,
+        7.6
+      ],
+      "target": [
+        -12.3,
+        5.5,
+        6.6
+      ],
+      "fov": 34,
+      "fit": true,
+      "hide": [
+        "Roofs",
+        "Solar",
+        "Trellises",
+        "Canopies"
+      ],
+      "alone": true
+    },
+    {
+      "name": "Entrance",
+      "area": "Offices",
+      "room": "offices",
+      "inside": true,
+      "position": [
+        12.82,
+        7.16,
+        0.38
+      ],
+      "target": [
+        13.33,
+        6.81,
+        -5.72
+      ],
+      "fov": 58
+    },
+    {
+      "name": "Open office",
+      "area": "Offices",
+      "room": "offices",
+      "inside": true,
+      "position": [
+        11.55,
+        7.16,
+        -12.32
+      ],
+      "target": [
+        17.64,
+        6.5,
+        -16.39
+      ],
+      "fov": 58
+    },
+    {
+      "name": "Office",
+      "area": "Offices",
+      "room": "offices",
+      "inside": true,
+      "position": [
+        10.74,
+        7.16,
+        -19.38
+      ],
+      "target": [
+        11.8,
+        6.55,
+        -23.25
+      ],
+      "fov": 58
+    },
+    {
+      "name": "Corner office",
+      "area": "Offices",
+      "room": "offices",
+      "inside": true,
+      "position": [
+        17.26,
+        7.16,
+        -18.17
+      ],
+      "target": [
+        19.93,
+        6.45,
+        -22.48
+      ],
+      "fov": 58
+    },
+    {
+      "name": "West conference room",
+      "area": "Offices",
+      "room": "offices",
+      "inside": true,
+      "position": [
+        20.56,
+        7.16,
+        -5.08
+      ],
+      "target": [
+        17.64,
+        6.55,
+        -10.04
+      ],
+      "fov": 58
+    },
+    {
+      "name": "East conference room",
+      "area": "Offices",
+      "room": "offices",
+      "inside": true,
+      "position": [
+        10.66,
+        7.16,
+        -8.13
+      ],
+      "target": [
+        6.47,
+        6.5,
+        -5.47
+      ],
+      "fov": 58
+    },
+    {
+      "name": "Kitchenette",
+      "area": "Offices",
+      "room": "offices",
+      "inside": true,
+      "position": [
+        11.55,
+        7.16,
+        -10.29
+      ],
+      "target": [
+        8.75,
+        6.5,
+        -11.05
+      ],
+      "fov": 58
+    },
+    {
+      "name": "Mail room",
+      "area": "Offices",
+      "room": "offices",
+      "inside": true,
+      "position": [
+        18.71,
+        7.16,
+        -0.28
+      ],
+      "target": [
+        19.17,
+        6.45,
+        5.46
+      ],
+      "fov": 58
+    },
+    {
+      "name": "Quiet room",
+      "area": "Offices",
+      "room": "offices",
+      "inside": true,
+      "position": [
+        9.13,
+        7.16,
+        -16.95
+      ],
+      "target": [
+        10.15,
+        6.3,
+        -13.85
+      ],
+      "fov": 58
+    },
+    {
+      "name": "Office plan",
+      "area": "Offices",
+      "room": "offices",
+      "position": [
+        14.6,
+        42.5,
+        -11.5
+      ],
+      "target": [
+        12.4,
+        5.5,
+        -11.5
+      ],
+      "fov": 34,
+      "fit": true,
+      "hide": [
+        "Roofs",
+        "Solar",
+        "Trellises",
+        "Canopies"
+      ]
+    },
+    {
+      "name": "Entrance",
+      "area": "Hall",
+      "room": "hall",
+      "inside": true,
+      "position": [
+        26.79,
+        7.16,
+        5.71
+      ],
+      "target": [
+        31.87,
+        6.96,
+        -6.99
+      ],
+      "fov": 58
+    },
+    {
+      "name": "Dining",
+      "area": "Hall",
+      "room": "hall",
+      "inside": true,
+      "position": [
+        27.04,
+        7.16,
+        -11.82
+      ],
+      "target": [
+        34.66,
+        7.01,
+        -16.64
+      ],
+      "fov": 58
+    },
+    {
+      "name": "From the stage",
+      "area": "Hall",
+      "room": "hall",
+      "inside": true,
+      "position": [
+        38.09,
+        7.37,
+        -20.96
+      ],
+      "target": [
+        30.6,
+        7.01,
+        -10.8
+      ],
+      "fov": 58
+    },
+    {
+      "name": "Serving counter",
+      "area": "Hall",
+      "room": "hall",
+      "inside": true,
+      "position": [
+        33.65,
+        7.16,
+        -0.89
+      ],
+      "target": [
+        27.04,
+        6.96,
+        2.15
+      ],
+      "fov": 58
+    },
+    {
+      "name": "Lounge",
+      "area": "Hall",
+      "room": "hall",
+      "inside": true,
+      "position": [
+        29.33,
+        7.16,
+        -24.01
+      ],
+      "target": [
+        31.11,
+        6.81,
+        -30.61
+      ],
+      "fov": 58
+    },
+    {
+      "name": "Kitchen",
+      "area": "Hall",
+      "room": "hall",
+      "inside": true,
+      "position": [
+        24.45,
+        7.16,
+        -3.48
+      ],
+      "target": [
+        22.85,
+        6.71,
+        3.17
+      ],
+      "fov": 58
+    },
+    {
+      "name": "Hall plan",
+      "area": "Hall",
+      "room": "hall",
+      "position": [
+        32.6,
+        68,
+        -13.1
+      ],
+      "target": [
+        30.4,
+        5.5,
+        -13.1
+      ],
+      "fov": 34,
+      "fit": true,
+      "hide": [
+        "Roofs",
+        "Solar",
+        "Trellises",
+        "Canopies"
+      ]
+    },
+    {
+      "name": "Women",
+      "area": "Restrooms",
+      "room": "restrooms",
+      "inside": true,
+      "position": [
+        0.93,
+        7.16,
+        6.98
+      ],
+      "target": [
+        -1.66,
+        6.65,
+        4.44
+      ],
+      "fov": 62
+    },
+    {
+      "name": "Women's lounge",
+      "area": "Restrooms",
+      "room": "restrooms",
+      "inside": true,
+      "position": [
+        1.64,
+        7.16,
+        7.11
+      ],
+      "target": [
+        3.67,
+        6.45,
+        4.06
+      ],
+      "fov": 60
+    },
+    {
+      "name": "Men",
+      "area": "Restrooms",
+      "room": "restrooms",
+      "inside": true,
+      "position": [
+        4.69,
+        7.16,
+        5.71
+      ],
+      "target": [
+        8.75,
+        6.65,
+        6.22
+      ],
+      "fov": 62
+    },
+    {
+      "name": "Men's stalls",
+      "area": "Restrooms",
+      "room": "restrooms",
+      "inside": true,
+      "position": [
+        7.43,
+        7.16,
+        4.31
+      ],
+      "target": [
+        10.02,
+        6.5,
+        2.28
+      ],
+      "fov": 62
+    },
+    {
+      "name": "Restroom plan",
+      "area": "Restrooms",
+      "room": "restrooms",
+      "position": [
+        4.4,
+        23.5,
+        4.6
+      ],
+      "target": [
+        4.4,
+        5.5,
+        3.7
+      ],
+      "fov": 34,
+      "fit": true,
+      "hide": [
+        "Roofs",
+        "Solar",
+        "Trellises",
+        "Canopies"
+      ]
+    },
+    {
+      "name": "From the seats",
+      "area": "Auditorium",
+      "room": "auditorium",
+      "inside": true,
+      "position": [
+        -16.01,
+        7.21,
+        -2.42
+      ],
+      "target": [
+        -11.82,
+        7.77,
+        -23.25
+      ],
+      "fov": 56
+    },
+    {
+      "name": "From the risers",
+      "area": "Auditorium",
+      "room": "auditorium",
+      "inside": true,
+      "position": [
+        -14.49,
+        10.11,
+        8.0
+      ],
+      "target": [
+        -12.2,
+        7.31,
+        -22.48
+      ],
+      "fov": 50
+    },
+    {
+      "name": "Stage",
+      "area": "Auditorium",
+      "room": "auditorium",
+      "inside": true,
+      "position": [
+        -13.34,
+        7.87,
+        -20.96
+      ],
+      "target": [
+        -12.07,
+        7.87,
+        -0.64
+      ],
+      "fov": 58
+    },
+    {
+      "name": "Sound booth",
+      "area": "Auditorium",
+      "room": "auditorium",
+      "inside": true,
+      "position": [
+        -0.9,
+        7.21,
+        -0.89
+      ],
+      "target": [
+        -13.34,
+        7.87,
+        -23.25
+      ],
+      "fov": 54
+    },
+    {
+      "name": "Seating plan",
+      "area": "Auditorium",
+      "room": "auditorium",
+      "position": [
+        -12.3,
+        82.5,
+        -2.6
+      ],
+      "target": [
+        -12.3,
+        5.5,
+        -6.6
+      ],
+      "fov": 34,
+      "fit": true,
+      "hide": [
+        "Roofs",
+        "Solar",
+        "Trellises",
+        "Canopies"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "label": "Roofs",
+      "nodes": [
+        "Clay_tile_roof",
+        "Flat_roof",
+        "Flat_roof_new",
+        "Tower_roof",
+        "Parapet_tile",
+        "Rafter_tails"
+      ],
+      "rooms": [
+        "auditorium",
+        "lobby",
+        "kids",
+        "classrooms",
+        "offices",
+        "restrooms",
+        "hall"
+      ]
+    },
+    {
+      "label": "Solar",
+      "nodes": [
+        "Solar_panels",
+        "Solar_backs"
+      ]
+    },
+    {
+      "label": "Trellises",
+      "nodes": [
+        "Trellis_cedar",
+        "Bronze_posts"
+      ]
+    },
+    {
+      "label": "Canopies",
+      "nodes": [
+        "Canopy_plaster",
+        "Canopy_soffit"
+      ]
+    },
+    {
+      "label": "Grounds",
+      "nodes": [
+        "Ground",
+        "Building_pad",
+        "Ground_edge",
+        "Glass_screens",
+        "Pool_water",
+        "Planted_slope",
+        "Lawn",
+        "Site_concrete",
+        "Paving",
+        "Crosses",
+        "Stone",
+        "Screen_posts"
+      ],
+      "groups": [
+        "Plaza"
+      ],
+      "standIns": [
+        "Base_added"
+      ]
+    },
+    {
+      "label": "Planting",
+      "groups": [
+        "Trees",
+        "Planting",
+        "Lot planting"
+      ]
+    },
+    {
+      "label": "Cars",
+      "groups": [
+        "Vehicles",
+        "Visiting vehicles"
+      ]
+    },
+    {
+      "label": "Surroundings",
+      "surroundings": true
+    }
+  ],
+  "doors": [
+    [
+      31.87,
+      31.54,
+      2
+    ],
+    [
+      37.96,
+      25.32,
+      2
+    ],
+    [
+      -14.11,
+      37.56,
+      1.9
+    ],
+    [
+      -10.45,
+      37.56,
+      1.9
+    ],
+    [
+      39.84,
+      13.64,
+      2.4
+    ],
+    [
+      -14.77,
+      13.51,
+      1.9
+    ],
+    [
+      -9.89,
+      13.51,
+      1.9
+    ],
+    [
+      -20.91,
+      12.01,
+      1.9
+    ],
+    [
+      -3.74,
+      12.01,
+      1.9
+    ],
+    [
+      -21.22,
+      0.63,
+      1.9
+    ],
+    [
+      -3.44,
+      0.63,
+      1.9
+    ],
+    [
+      -29.04,
+      8.68,
+      1.9
+    ],
+    [
+      -29.04,
+      14.14,
+      1.1
+    ],
+    [
+      -28.86,
+      21.53,
+      1.0
+    ],
+    [
+      -26.78,
+      18.66,
+      1.0
+    ],
+    [
+      -32.44,
+      27.66,
+      2.0
+    ],
+    [
+      -15.36,
+      10.49,
+      1.0
+    ],
+    [
+      -10.51,
+      10.49,
+      1.0
+    ],
+    [
+      -9.24,
+      10.49,
+      1.0
+    ],
+    [
+      16.54,
+      0.81,
+      1.0
+    ],
+    [
+      3.37,
+      -4.12,
+      1.1
+    ],
+    [
+      3.65,
+      -18.24,
+      1.9
+    ],
+    [
+      3.68,
+      7.53,
+      1.0
+    ],
+    [
+      6.51,
+      7.53,
+      1.0
+    ],
+    [
+      26.94,
+      7.5,
+      1.9
+    ],
+    [
+      39.66,
+      0.91,
+      2.3
+    ],
+    [
+      25.09,
+      -3.38,
+      1.0
+    ],
+    [
+      25.09,
+      -6.63,
+      1.9
+    ],
+    [
+      25.09,
+      -24.46,
+      1.0
+    ]
+  ]
+}

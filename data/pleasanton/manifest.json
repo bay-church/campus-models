@@ -1,0 +1,161 @@
+{
+  "id": "pleasanton",
+  "title": "The Bay Church, Pleasanton",
+  "model": "model.glb",
+  "description": "The building at 6626 Owens Drive as it stands today, its parking lot and the buildings around it.",
+  "note": "Made without drawings, from public aerial photos and laser measurements. Walls, roofs, trees and the parking lot are placed from those. Windows, doors, colors, plant species and cars are approximate or illustrative. Aerial photos by USDA NAIP, 2024. Ground heights and laser measurements (2021) by the USGS. Buildings further away are simplified, with outlines by FEMA and Oak Ridge National Laboratory.",
+  "surroundings": {
+    "model": "surroundings.glb",
+    "lifts": {}
+  },
+  "sun": {
+    "from": [
+      -0.62,
+      0.6,
+      -0.5
+    ],
+    "radius": 130,
+    "turn": -1.64
+  },
+  "views": [
+    {
+      "name": "Front",
+      "area": "Outside",
+      "position": [
+        -44,
+        56,
+        -80
+      ],
+      "target": [
+        16,
+        0,
+        -4
+      ],
+      "fov": 36,
+      "fit": true
+    },
+    {
+      "name": "Entrance",
+      "area": "Outside",
+      "position": [
+        -20,
+        3.2,
+        -35
+      ],
+      "target": [
+        -8,
+        2,
+        -13
+      ],
+      "fov": 45
+    },
+    {
+      "name": "Street",
+      "area": "Outside",
+      "position": [
+        -42,
+        4.5,
+        -54
+      ],
+      "target": [
+        2,
+        1.5,
+        -14
+      ],
+      "fov": 45
+    },
+    {
+      "name": "Parking lot",
+      "area": "Outside",
+      "position": [
+        104,
+        22,
+        -52
+      ],
+      "target": [
+        40,
+        0,
+        -22
+      ],
+      "fov": 40
+    },
+    {
+      "name": "Rear",
+      "area": "Outside",
+      "position": [
+        -48,
+        30,
+        74
+      ],
+      "target": [
+        18,
+        0,
+        18
+      ],
+      "fov": 36,
+      "fit": true
+    },
+    {
+      "name": "Neighborhood",
+      "area": "Outside",
+      "position": [
+        -150,
+        170,
+        -230
+      ],
+      "target": [
+        10,
+        0,
+        -10
+      ],
+      "fov": 36,
+      "fit": true
+    },
+    {
+      "name": "From above",
+      "area": "Outside",
+      "position": [
+        30,
+        210,
+        6
+      ],
+      "target": [
+        30,
+        0,
+        5
+      ],
+      "fov": 36,
+      "fit": true
+    }
+  ],
+  "parts": [
+    {
+      "label": "Nearby buildings",
+      "groups": [
+        "Nearby buildings"
+      ]
+    },
+    {
+      "label": "Trees",
+      "groups": [
+        "Trees"
+      ]
+    },
+    {
+      "label": "Planting",
+      "groups": [
+        "Planting"
+      ]
+    },
+    {
+      "label": "Cars",
+      "groups": [
+        "Vehicles"
+      ]
+    },
+    {
+      "label": "Surroundings",
+      "surroundings": true
+    }
+  ]
+}
